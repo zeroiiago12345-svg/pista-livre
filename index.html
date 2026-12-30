@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pista Livre: jogo de skate para PC</title>
+<meta name="description" content="Jogo de skate 3D grátis para Windows. Jogue sozinho ou em salas online com até 8 pessoas.">
+<meta property="og:title" content="Pista Livre">
+<meta property="og:description" content="Jogo de skate 3D grátis para Windows, com salas online para até 8 pessoas.">
+<meta property="og:image" content="https://zeroiiago12345-svg.github.io/pista-livre/link.jpg">
+<link rel="icon" href="icone.png">
+<style>
+@font-face{font-family:Spray;src:url(spray.woff2);font-display:swap}
+@font-face{font-family:Barlow;src:url(BarlowCondensed-Medium.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url(BarlowCondensed-Bold.ttf);font-weight:700;font-display:swap}
+:root{--tinta:#101417;--verm:#d3101c;--claro:#f3f1ea}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:500 21px/1.45 Barlow,sans-serif;color:var(--tinta);background:linear-gradient(#dcd9d1b8,#dcd9d1b8) fixed,#bdbab2 url(concreto.webp) 0 0/420px}
+h1,h2,h3{font-family:Spray,Barlow,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:4px solid #fff;outline-offset:3px;box-shadow:0 0 0 8px var(--tinta)}
+.w{width:min(1120px,100% - 40px);margin:auto}
+header{background:url(azul.webp) 0 0/420px;border-bottom:5px solid var(--verm)}
+header .w{display:flex;align-items:center;gap:26px;min-height:66px}
+header img{height:46px;display:block}
+nav{margin-left:auto;display:flex;gap:24px;font-weight:700}
+nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.capa{min-height:min(720px,86vh);display:flex;align-items:flex-end;background:linear-gradient(90deg,#101417d9,#10141780 42%,#10141700 68%),url(capa.webp) 50% 55%/cover;color:#fff;padding:60px 0 56px}
+.capa h1{font-size:clamp(52px,8.4vw,112px)}
+.capa p{font-size:26px;max-width:17em;margin:14px 0 28px}
+.bt{display:inline-block;font:400 34px/1 Spray,Barlow,sans-serif;color:#fff;text-decoration:none;padding:23px 38px 21px;background:url(vermelho.webp) 0 0/420px;clip-path:polygon(0 7%,4% 0,19% 5%,37% 0,58% 4%,79% 0,97% 5%,100% 12%,99% 47%,100% 90%,95% 100%,74% 95%,52% 100%,31% 96%,12% 100%,1% 94%,0 55%);transition:filter .15s}
+.bt:hover{filter:brightness(1.2)}
+.bt:focus-visible{outline-offset:-7px}
+.capa small{display:block;margin-top:14px;font-size:19px}
+section{padding:76px 0}
+h2{font-size:clamp(36px,5vw,58px);margin-bottom:34px}
+.azul{background:linear-gradient(#39cfd2a6,#39cfd2a6),url(azul.webp) 0 0/420px;border-block:5px solid var(--verm)}
+.duo{display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:center}
+.duo p+p{margin-top:14px}
+img.f{width:100%;height:auto;display:block;border:5px solid var(--tinta)}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+figcaption{padding-top:10px}figcaption b{font-size:25px;display:block;line-height:1.2}
+.esc{background:var(--tinta);color:var(--claro)}
+ol{padding:0;list-style:none;counter-reset:n;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+ol li{counter-increment:n}ol li:before{content:counter(n);font:400 58px/1 Spray,sans-serif;color:#2cc3c0;display:block;margin-bottom:8px}
+ol b{font-size:26px;display:block;line-height:1.2;margin-bottom:4px}
+.fim{margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.fim p{max-width:30em}
+dl{columns:2;column-gap:56px}
+dl div{break-inside:avoid;display:grid;grid-template-columns:7.2em 1fr;gap:14px;padding:9px 0;border-bottom:2px solid #10141738}
+dt{font-weight:700}
+footer{background:var(--tinta);color:#c9c7c0;padding:28px 0;font-size:18px}
+@media(max-width:800px){body{font-size:20px}nav{gap:18px}header .w{gap:14px}header img{height:36px}.duo,.par,ol{grid-template-columns:1fr;gap:30px}dl{columns:1}section{padding:54px 0}.capa{background:linear-gradient(0deg,#101417f0,#10141799 55%,#10141700),url(capa.webp) 52% 50%/cover}.capa p{font-size:23px}.bt{font-size:29px;padding:21px 30px 19px}}
+@media(max-width:420px){nav a:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bt{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><img src="logo.png" alt="Pista Livre"><nav><a href="#online">Online</a><a href="#controles">Controles</a><a href="#baixar">Baixar</a></nav></div></header>
+<main>
+<div class="capa"><div class="w"><h1>Pista Livre</h1><p>Jogo de skate 3D para PC. Ande sozinho ou dispute com os amigos em salas online.</p><a class="bt" data-exe href="#baixar">Baixar grátis</a><small>Windows 10 ou 11, 167 MB. Um arquivo só, sem instalar.</small></div></div>
+
+<section class="azul" id="online"><div class="w duo"><div><h2>Até 8 na mesma sala</h2><p>Crie uma sala e passe o código de 4 letras. Quem cria escolhe de 1 a 20 partidas, de 1, 2 ou 3 minutos.</p><p>Quem faz mais pontos vence a partida. No fim, quem venceu mais é o campeão, e quem somou mais pontos em todas é o MVP.</p></div><img class="f" src="placar.webp" width="1440" height="819" loading="lazy" alt="Tela de fim da disputa com campeão, MVP e placar"></div></section>
+
+<section><div class="w"><h2>Empurre. Caia. Volte.</h2><div class="par">
+<figure><img class="f" src="empurrao.webp" width="1440" height="819" loading="lazy" alt="Um skatista empurrando outro na pista"><figcaption><b>Derrube quem está do seu lado</b>No online, aperte F perto de alguém e estrague o combo dele.</figcaption></figure>
+<figure><img class="f" src="renascer.webp" width="1440" height="819" loading="lazy" alt="Skatista renascendo em uma mancha de spray"><figcaption><b>Volte de onde o skate parou</b>Você renasce no meio do spray e já sai andando.</figcaption></figure>
+</div></div></section>
+
+<section class="esc" id="baixar"><div class="w"><h2>Como baixar e abrir</h2><ol>
+<li><b>Baixe no computador</b>O jogo é para Windows. No celular ele não abre.</li>
+<li><b>Abra o PistaLivre.exe</b>Não tem instalação. É só dar dois cliques.</li>
+<li><b>Se o Windows avisar</b>O jogo ainda não tem assinatura digital, por isso pode aparecer um aviso. Clique em "Mais informações" e em "Executar assim mesmo".</li></ol>
+<div class="fim"><a class="bt" data-exe href="#baixar">Baixar grátis</a><p>As salas online funcionam quando o servidor do jogo está ligado. Sozinho, dá para jogar sempre.</p></div></div></section>
+
+<section id="controles"><div class="w"><h2>Controles</h2><dl>
+<div><dt>W / S</dt><dd>Remar / frear</dd></div>
+<div><dt>A / D</dt><dd>Virar no chão, girar no ar</dd></div>
+<div><dt>Espaço</dt><dd>Segure para agachar, solte para o ollie</dd></div>
+<div><dt>J / L</dt><dd>Kickflip / heelflip</dd></div>
+<div><dt>K / U</dt><dd>Pop shove-it / varial kickflip</dd></div>
+<div><dt>I / O</dt><dd>360 flip / hardflip</dd></div>
+<div><dt>Q / E</dt><dd>Segure no ar para o grab</dd></div>
+<div><dt>Shift</dt><dd>Segure para o manual</dd></div>
+<div><dt>Cano ou borda</dt><dd>Caia em cima para fazer grind</dd></div>
+<div><dt>F</dt><dd>Empurrar, no online</dd></div>
+<div><dt>R</dt><dd>Voltar ao início</dd></div>
+<div><dt>Esc / F11</dt><dd>Menu / tela cheia</dd></div>
+</dl></div></section>
+</main>
+<footer><div class="w">Pista Livre, um jogo de Zero - DEV.</div></footer>
+<script>
+// endereço do EXE no GitHub Releases, descoberto pelo próprio endereço do site (usuario.github.io/repositorio)
+const u=location.hostname.match(/^(.+)\.github\.io$/),r=location.pathname.split('/')[1];
+if(u&&r)for(const a of document.querySelectorAll('[data-exe]'))a.href=`https://github.com/${u[1]}/${r}/releases/latest/download/PistaLivre.exe`;
+</script>
+</body></html>
