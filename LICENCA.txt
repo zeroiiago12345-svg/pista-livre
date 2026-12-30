@@ -1,0 +1,19 @@
+PISTA LIVRE
+Copyright (c) 2026 Zero - DEV. Todos os direitos reservados.
+
+O Pista Livre NÃO é open source (código aberto).
+
+Você pode baixar e jogar de graça e compartilhar o link oficial do site.
+
+Sem autorização por escrito do autor, você não pode:
+- copiar, modificar ou usar o código, a arte, a marca ou outras partes do jogo e do site;
+- vender o jogo ou publicar o arquivo em outro lugar;
+- distribuir versões modificadas.
+
+Partes de terceiros continuam com as licenças dos seus autores, como o
+Godot Engine (licença MIT, godotengine.org/license), a fonte Barlow
+(SIL Open Font License, em OFL.txt) e materiais de domínio público (CC0).
+
+English: Pista Livre is NOT open source. All rights reserved. Free to download
+and play; no copying, modification, resale or redistribution without written
+permission. Third-party components remain under their own licenses.
