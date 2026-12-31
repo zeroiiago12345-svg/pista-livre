@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pista Livre, jogo de skate de Zero - DEV</title>
-<meta name="description" content="Jogo de skate 3D grátis para Windows. Jogue sozinho ou em salas online com até 8 pessoas.">
+<meta name="description" content="Jogo de skate 3D grátis para Windows e Android. Jogue sozinho ou em salas online com até 8 pessoas.">
 <meta property="og:title" content="Pista Livre">
-<meta property="og:description" content="Jogo de skate 3D grátis para Windows, com salas online para até 8 pessoas.">
+<meta property="og:description" content="Jogo de skate 3D grátis para Windows e Android, com salas online para até 8 pessoas.">
 <meta property="og:image" content="https://zeroiiago12345-svg.github.io/pista-livre/link.jpg">
 <link rel="icon" href="icone.png">
 <style>
@@ -35,6 +35,7 @@ a{color:var(--azul)}
 .bt{display:inline-block;font:400 32px/1 Spray,Barlow,sans-serif;color:#fff;text-decoration:none;padding:22px 36px 20px;background:url(vermelho.webp) 0 0/420px;clip-path:polygon(0 7%,4% 0,19% 5%,37% 0,58% 4%,79% 0,97% 5%,100% 12%,99% 47%,100% 90%,95% 100%,74% 95%,52% 100%,31% 96%,12% 100%,1% 94%,0 55%);transition:filter .15s}
 .bt:hover{filter:brightness(1.2)}.bt:focus-visible{outline-offset:-7px}
 .baixa b{display:block;font-size:24px;line-height:1.25}.baixa span{color:#c4c7c5}
+.baixa+.baixa{margin-top:22px}.baixa .bt{min-width:300px;text-align:center}.bt.az{background-image:url(azul.webp)}h3{font-size:24px;margin-top:26px}
 .txt .nota{margin-top:16px;color:#c4c7c5}.ficha{margin-top:36px}.ficha th{width:6.4em}
 table{width:100%;border-collapse:collapse}
 th,td{text-align:left;vertical-align:top;padding:8px 0;border-bottom:1px solid var(--fio)}
@@ -59,34 +60,44 @@ footer{border-top:1px solid var(--fio);padding:22px 40px;font-size:18px;color:#c
 <h1 class="capa"><img src="logo.png" alt="Pista Livre"></h1>
 <div class="corpo">
 <div class="txt">
-<p class="lead">Jogo de skate 3D para PC. Ande sozinho na pista ou dispute com os amigos em salas online.</p>
+<p class="lead">Jogo de skate 3D para PC e celular. Ande sozinho na pista ou dispute com os amigos em salas online.</p>
 <p>Mande ollies, flips, grabs, manuais e grinds, emende tudo num combo e tente bater o seu recorde em 2 minutos. O skatista é seu: mude a roupa, as cores e o desenho do shape.</p>
-<p>No online, cabem até 8 na mesma sala. Quem cria escolhe de 1 a 20 partidas. Quem vencer mais é o campeão, e quem somar mais pontos em todas é o MVP. Se alguém chegar perto demais, empurre.</p>
+<p>No online, cabem até 8 na mesma sala, e quem está no PC joga com quem está no celular. Quem cria escolhe de 1 a 20 partidas. Quem vencer mais é o campeão, e quem somar mais pontos em todas é o MVP. Se alguém chegar perto demais, empurre.</p>
 
 <section id="baixar"><h2>Baixar</h2>
-<div class="baixa"><a class="bt" data-exe href="https://github.com/zeroiiago12345-svg/pista-livre/releases/latest/download/PistaLivre.exe">Baixar grátis</a><p><b>PistaLivre.exe</b><span><span id="tam">159 MB</span>, Windows, versão <span id="ver">1.0</span></span></p></div></section>
+<div class="baixa"><a class="bt" data-exe href="https://github.com/zeroiiago12345-svg/pista-livre/releases/latest/download/PistaLivre.exe">Para PC</a><p><b>PistaLivre.exe</b><span><span id="tam">160 MB</span>, Windows, versão <span class="ver">1.4</span></span></p></div>
+<div class="baixa"><a class="bt az" href="https://github.com/zeroiiago12345-svg/pista-livre/releases/latest/download/PistaLivre.apk">Para celular</a><p><b>PistaLivre.apk</b><span><span id="tamc">58 MB</span>, Android, versão <span class="ver">1.4</span></span></p></div></section>
 
-<section><h2>Como abrir</h2><ol>
-<li>Baixe no computador. O jogo não abre no celular.</li>
+<section><h2>Como abrir</h2><h3>No PC</h3><ol>
 <li>Dê dois cliques no PistaLivre.exe. Não precisa instalar.</li>
-<li>Se o Windows avisar que não conhece o aplicativo, clique em "Mais informações" e em "Executar assim mesmo". Isso acontece porque o jogo ainda não tem assinatura digital.</li></ol>
-<p class="nota">O jogo se atualiza sozinho quando sai uma versão nova. Para jogar online é preciso criar uma conta grátis no próprio jogo. As salas funcionam quando o servidor está ligado.</p></section>
+<li>Se o Windows avisar que não conhece o aplicativo, clique em "Mais informações" e em "Executar assim mesmo". Isso acontece porque o jogo ainda não tem assinatura digital.</li></ol><h3>No celular</h3><ol>
+<li>Baixe o PistaLivre.apk pelo navegador do celular e abra o arquivo.</li>
+<li>O Android vai pedir para permitir a instalação pelo navegador, porque o jogo não vem da Play Store. Permita e toque em "Instalar".</li>
+<li>Se ficar lento, abra Ajustes no jogo e escolha os gráficos leves.</li></ol>
+<p class="nota">No PC, o jogo se atualiza sozinho. No celular, aparece um botão no menu quando sai uma versão nova. Para jogar online é preciso criar uma conta grátis no próprio jogo. As salas funcionam quando o servidor está ligado.</p></section>
 
-<section id="controles"><h2>Controles</h2><table>
+<section id="controles"><h2>Controles</h2><h3>No PC</h3><table>
 <tr><th scope="row">W / S</th><td>Remar / frear</td></tr>
 <tr><th scope="row">A / D</th><td>Virar no chão, girar no ar</td></tr>
 <tr><th scope="row">Espaço</th><td>Segure para agachar, solte para o ollie</td></tr>
-<tr><th scope="row">J / L</th><td>Kickflip / heelflip</td></tr>
-<tr><th scope="row">K / U</th><td>Pop shove-it / varial kickflip</td></tr>
 <tr><th scope="row">I / O</th><td>360 flip / hardflip</td></tr>
 <tr><th scope="row">Q / E</th><td>Segure no ar para o grab</td></tr>
 <tr><th scope="row">Shift</th><td>Segure para o manual</td></tr>
 <tr><th scope="row">Cano ou borda</th><td>Caia em cima para fazer grind</td></tr>
 <tr><th scope="row">F</th><td>Empurrar, no online</td></tr>
 <tr><th scope="row">R</th><td>Voltar ao início</td></tr>
-<tr><th scope="row">Esc / F11</th><td>Menu / tela cheia</td></tr></table></section>
+<tr><th scope="row">Esc / F11</th><td>Menu / tela cheia</td></tr></table>
+<h3>No celular</h3><table>
+<tr><th scope="row">Analógico</th><td>Remar, frear, virar e girar no ar</td></tr>
+<tr><th scope="row">Pulo</th><td>Segure para agachar, solte para o ollie</td></tr>
+<tr><th scope="row">360 flip</th><td>De novo no ar faz o duplo</td></tr>
+<tr><th scope="row">Hardflip</th><td>De novo no ar faz o duplo</td></tr>
+<tr><th scope="row">Grab</th><td>No ar segura o skate, no chão segura o manual</td></tr></table></section>
 
-<section id="novidades"><h2>Novidades da 1.3</h2><ul>
+<section id="novidades"><h2>Novidades da 1.4</h2><ul>
+<li>Pista Livre no Android, com controles na tela e gráficos mais leves.</li>
+<li>Quem joga no celular entra nas mesmas salas de quem joga no PC, com a mesma CUBE Account.</li>
+<li>Controles mais simples: as manobras de flip agora são o 360 flip e o hardflip.</li></ul><h3>Na 1.3</h3><ul>
 <li>Praça, Piscina e Noite redesenhadas em linhas, com embalo e espaço para pousar.</li>
 <li>Tracejado no chão mostrando o caminho nos quatro mapas.</li>
 <li>Corrimãos que ficavam invisíveis nos mapas novos, consertados.</li></ul><h3>Na 1.2</h3><ul>
@@ -114,10 +125,10 @@ footer{border-top:1px solid var(--fio);padding:22px 40px;font-size:18px;color:#c
 <section class="ficha"><h2>Ficha do jogo</h2><table>
 <tr><th scope="row">Autor</th><td>Zero - DEV</td></tr>
 <tr><th scope="row">Preço</th><td>Grátis</td></tr>
-<tr><th scope="row">Plataforma</th><td>Windows 10 e 11</td></tr>
+<tr><th scope="row">Plataforma</th><td>Windows 10 e 11, Android 7 ou mais novo</td></tr>
 <tr><th scope="row">Gênero</th><td>Esporte, skate</td></tr>
 <tr><th scope="row">Jogadores</th><td>1, ou até 8 online</td></tr>
-<tr><th scope="row">Joga com</th><td>Teclado ou controle</td></tr>
+<tr><th scope="row">Joga com</th><td>Teclado, controle ou toque na tela</td></tr>
 <tr><th scope="row">Idioma</th><td>Português</td></tr>
 <tr hidden><th scope="row">Lançamento</th><td id="data"></td></tr>
 <tr hidden><th scope="row">Downloads</th><td id="qtd"></td></tr>
@@ -133,8 +144,9 @@ for(const b of document.querySelectorAll('.fotos button'))b.onclick=()=>{const i
 D.onclick=e=>{if(e.target===D)D.close()};
 // versão, tamanho, data e downloads vêm do último lançamento no GitHub
 fetch('https://api.github.com/repos/zeroiiago12345-svg/pista-livre/releases?per_page=100').then(r=>r.ok?r.json():[]).then(L=>{
-  if(!L.length)return;const x=L[0],a=x.assets.find(a=>a.name==='PistaLivre.exe');
-  $('#ver').textContent=x.tag_name.replace(/^v/,'');if(a)$('#tam').textContent=Math.round(a.size/1048576)+' MB';
+  if(!L.length)return;const x=L[0],v=x.tag_name.replace(/^v/,'');
+  document.querySelectorAll('.ver').forEach(e=>e.textContent=v);
+  for(const[q,n]of[['#tam','PistaLivre.exe'],['#tamc','PistaLivre.apk']]){const a=x.assets.find(a=>a.name===n);if(a)$(q).textContent=Math.round(a.size/1048576)+' MB'}
   const p=(q,t)=>{$(q).textContent=t;$(q).parentNode.hidden=false};
   p('#data',new Date(x.published_at).toLocaleDateString('pt-BR'));
   const n=L.flatMap(x=>x.assets).reduce((s,a)=>s+a.download_count,0);if(n>=10)p('#qtd',n.toLocaleString('pt-BR'));
